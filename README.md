@@ -10,5 +10,4 @@ Sometimes I play blox.io or Roblox.
 I like playing board games like chess, monopoly, go etc.
 You can find me in many social medias or online games.
 I'm new to web development.
-So, it's my 1st web ever created.
 So, don't be disappointed. 
